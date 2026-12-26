@@ -67,7 +67,7 @@ export default {
         "gradient-dawn": "var(--gradient-dawn)",
       },
       fontFamily: {
-        display: ["Cormorant Garamond", "Georgia", "serif"],
+        display: ["Hanken Grotesk", "Inter", "system-ui", "sans-serif"],
         fairy: ["Caveat", "cursive"],
         body: ["Inter", "system-ui", "sans-serif"],
       },

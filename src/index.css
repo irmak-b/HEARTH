@@ -90,18 +90,18 @@
 
 @layer base {
   * { @apply border-border; }
-  html { font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif; }
+  html { font-family: 'Hanken Grotesk', 'Inter', system-ui, sans-serif; }
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "liga" 1, "dlig" 1;
   }
   h1, h2, h3, h4 {
-    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-    font-weight: 500;
-    letter-spacing: -0.01em;
+    font-family: 'Hanken Grotesk', 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
   }
-  .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
-  .font-fairy { font-family: 'Caveat', 'Cormorant Garamond', cursive; }
+  .font-display { font-family: 'Hanken Grotesk', 'Inter', system-ui, sans-serif; }
+  .font-fairy { font-family: 'Caveat', 'Hanken Grotesk', cursive; }
   .font-body { font-family: 'Inter', system-ui, sans-serif; }
 }
 
